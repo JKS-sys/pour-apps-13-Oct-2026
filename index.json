@@ -2,7 +2,7 @@
  "meta": {
   "name": "pour-apps",
   "owner": "Jagadeesh Kumar S",
-  "synced_at": "2026-12-12T09:53:50.672Z",
+  "synced_at": "2026-12-13T04:50:58.873Z",
   "source": "https://github.com/JKS-sys/pour-apps-13-Oct-2026",
   "apps": 16
  },
@@ -274,9 +274,9 @@
    ],
    "desc": "AI terminal that marks which commands worked and which failed",
    "homepage": "https://ipconfig.co.network/keel",
-   "version": "0.4.12",
-   "sha256": "afdec55bde2582e5078ef891969a6b6b8b36431670e6392afdf38bf33054b90c",
-   "url": "https://ipconfig.co.network/updates/keel/Keel-0.4.12-macos-apple-silicon-06-nov-2026.app.tar.gz",
+   "version": "0.4.13",
+   "sha256": "ce5a1e4f713eec7847808a01bb91eade9397fa9cf26fe33b8bc9712388fb7b77",
+   "url": "https://ipconfig.co.network/updates/keel/Keel-0.4.13-macos-apple-silicon-12-dec-2026.app.tar.gz",
    "container": {
     "type": "tar"
    },
@@ -326,11 +326,11 @@
     "releases": "https://github.com/JKS-sys/keel-releases-29-sep-2026/releases"
    },
    "_feed": {
-    "version": "0.4.12",
+    "version": "0.4.13",
     "platforms": {
      "macos-arm64": {
-      "url": "https://ipconfig.co.network/updates/keel/Keel-0.4.12-macos-apple-silicon-06-nov-2026.app.tar.gz",
-      "sha256": "afdec55bde2582e5078ef891969a6b6b8b36431670e6392afdf38bf33054b90c"
+      "url": "https://ipconfig.co.network/updates/keel/Keel-0.4.13-macos-apple-silicon-12-dec-2026.app.tar.gz",
+      "sha256": "ce5a1e4f713eec7847808a01bb91eade9397fa9cf26fe33b8bc9712388fb7b77"
      }
     }
    }
